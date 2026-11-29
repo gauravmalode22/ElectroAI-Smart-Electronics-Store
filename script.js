@@ -1,14 +1,36 @@
 
-console.log("ElectroAI JavaScript is working");
+console.log("GadgetIQ JavaScript is working!");
 
-// Find the first Add to Cart button
+// Create an empty shopping cart
+const cart = [];
+
+// Select all Add to Cart buttons
 const buttons = document.querySelectorAll(".add-to-cart");
 
+// Visit each button
+buttons.forEach(function(button) {
 
-// Listen for a click
-buttons.forEach(function(button){
-  button.addEventListener("click",function(){
-    console.log("Add to card clicked");
-  })
-})
+    button.addEventListener("click", function() {
 
+        // Find the product card
+        const productCard = button.parentElement;
+
+        // Read the product name
+        const productName = productCard.querySelector("h3").textContent;
+
+        // Read the product price
+        const productPrice = productCard.querySelector(".price").textContent;
+
+        // Add the product to the cart
+        cart.push(productName);
+
+        // Display product information
+        console.log("Product: " + productName);
+        console.log("Price: " + productPrice);
+
+        // Display the updated shopping cart
+        console.log(cart);
+
+    });
+
+});
