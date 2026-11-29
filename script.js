@@ -30,7 +30,7 @@ buttons.forEach(function(button) {
 
         // Display the updated shopping cart
         console.log(cart);
-
+      //  new code
     });
 
 });
