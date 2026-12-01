@@ -20,8 +20,14 @@ buttons.forEach(function(button) {
         // Read product name
         const productName = productCard.querySelector("h3").textContent;
 
-        // Read product price
-        const productPrice = productCard.querySelector(".price").textContent;
+        // Read product price as text
+        const priceText = productCard.querySelector(".price").textContent;
+
+        // Remove rupee symbol and commas
+        const cleanPrice = priceText.replace("₹", "").replaceAll(",", "");
+
+        // Convert string into number
+        const productPrice = Number(cleanPrice);
 
         // Create a product object
         const product = {
@@ -29,10 +35,10 @@ buttons.forEach(function(button) {
             price: productPrice
         };
 
-        // Add the object to the cart
+        // Add product to cart
         cart.push(product);
 
-        // Update the cart counter
+        // Update cart counter
         cartCount.textContent = cart.length;
 
         // Display the shopping cart
