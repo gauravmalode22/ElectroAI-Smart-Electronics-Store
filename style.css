@@ -15,10 +15,13 @@ body {
 }
 
 /* Store logo */
-.logo h2 {
-    color: #F3EED8;
-    margin: 0;
+
+.logo img {
+    width: 220px;
+    height: auto;
+    display: block;
 }
+
 
 /* Navigation links container */
 .nav-links {
